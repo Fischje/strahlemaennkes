@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 0.7.55 – 03.12.2026
+
+- Übersicht, Karte Grober Unfug: „Nicht dabei“ ist jetzt rot, passend zu Grober Unfug.
+
 ## Beta 0.7.54 – 22.11.2026
 
 - Handy-Leiste: Der Knopf „Unfug“ erscheint nur noch in den 30 Tagen vor einem Grober-Unfug-Event und solange es läuft. Sonst bleiben es vier Knöpfe.

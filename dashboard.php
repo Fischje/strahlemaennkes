@@ -152,7 +152,7 @@ require __DIR__.'/includes/header.php';
               <div class="small text-secondary"><?= e(unfug_when($unfug)) ?><?= $unfug['location'] ? ' · '.e($unfug['location']) : '' ?></div>
               <div class="mt-2 d-flex flex-wrap gap-1">
                 <?php if($unfug['status']==='yes'): ?><span class="badge text-bg-success">Du bist dabei</span>
-                <?php elseif($unfug['status']==='no'): ?><span class="badge text-bg-secondary">Nicht dabei</span>
+                <?php elseif($unfug['status']==='no'): ?><span class="badge text-bg-danger">Nicht dabei</span>
                 <?php else: ?><span class="badge text-bg-warning">Antwort fehlt noch</span><?php endif; ?>
                 <?php if($unfug['deadline'] && $unfugOpen): ?><span class="badge text-bg-light border">Frist <?= e(date('d.m.', strtotime((string)$unfug['deadline']))) ?></span><?php endif; ?>
                 <?php if($unfug['fee_cents'] !== null && $unfug['status']==='yes'): ?><span class="badge <?= (int)$unfug['paid'] ? 'text-bg-success' : 'text-bg-danger' ?>">Beitrag <?= (int)$unfug['paid'] ? 'bezahlt' : 'offen' ?></span><?php endif; ?>
